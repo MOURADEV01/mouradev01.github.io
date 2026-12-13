@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLYN: Flashcards e Estudo</title></head>
+<body style="font-family:system-ui;max-width:600px;margin:40px auto;padding:0 16px">
+<h1>FLYN: Flashcards e Estudo</h1>
+<p>Aplicativo de estudos com flashcards, quiz, simulado e diagnóstico.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.flashcards.flyn">Baixar na Google Play</a></p>
+<p><a href="https://flashquest.logomoderno.workers.dev/privacidade.html">Política de Privacidade</a></p>
+</body></html>
